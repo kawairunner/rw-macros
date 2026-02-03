@@ -45,26 +45,6 @@ BUJ
 BUJT
 B~22
 
-/NAME: CTV into pole-grab, imagine outskirts (face opposite)
-F~5
-~4
-D
-DJ~4
-D
-~5
-F~2
-FU~2
-F
-FD
-BDJ~4
-DJ
-J~5
-~1
-B
->label 1
-BU
->goto 1 unless scug animation VineGrab
-U
 
 /NAME: Tumble CTWC
 >label 1
